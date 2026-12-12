@@ -1,0 +1,155 @@
+{
+  "centering": {
+    "pairs": 400,
+    "unchanged_answers": 800,
+    "raw": 0.15,
+    "centered": 0.725
+  },
+  "primary": {
+    "siglip2_m2cqa": {
+      "tasks": 2201,
+      "correct": 1879,
+      "sources": 1879,
+      "accuracy": 0.8537028623353021,
+      "deletion": 0.6395622671633848,
+      "insertion": 0.7129834131630299,
+      "flip": 0.061202767429483766,
+      "retention": 0.8754656732304418,
+      "joint_p": 7.235648622561678e-34,
+      "holm_p": 2.1706945867685034e-33,
+      "certified": true
+    },
+    "siglip2_winoground": {
+      "tasks": 800,
+      "correct": 519,
+      "sources": 368,
+      "accuracy": 0.64875,
+      "deletion": 0.5665081521739131,
+      "insertion": 0.5975656702898551,
+      "flip": 0.11560693641618497,
+      "retention": 0.7360308285163777,
+      "joint_p": 0.01673723712712556,
+      "holm_p": 0.03347447425425112,
+      "certified": true
+    },
+    "siglip2_cii": {
+      "tasks": 765,
+      "correct": 190,
+      "sources": 180,
+      "accuracy": 0.24836601307189543,
+      "deletion": 0.5647453703703704,
+      "insertion": 0.5600694444444444,
+      "flip": 0.14210526315789473,
+      "retention": 0.5105263157894737,
+      "joint_p": 0.16826458193553256,
+      "holm_p": 0.16826458193553256,
+      "certified": false
+    }
+  },
+  "replication": {
+    "siglip2_heldout": {
+      "tasks": 1955,
+      "correct": 1651,
+      "sources": 1651,
+      "accuracy": 0.8445012787723786,
+      "deletion": 0.6608091055925702,
+      "insertion": 0.7178603876438522,
+      "flip": 0.07995154451847365,
+      "retention": 0.8649303452453059,
+      "joint_p": 2.0465996166418453e-39
+    }
+  },
+  "exploratory": {
+    "siglip2_dunhuang": {
+      "tasks": 95,
+      "correct": 39,
+      "sources": 35,
+      "accuracy": 0.4105263157894737,
+      "deletion": 0.6358333333333334,
+      "insertion": 0.662579365079365,
+      "flip": 0.2564102564102564,
+      "retention": 0.7692307692307693,
+      "joint_p": 0.20099428381595869
+    }
+  },
+  "generative": {
+    "qwen35_m2cqa": {
+      "tasks": 2201,
+      "correct": 1703,
+      "sources": 1703,
+      "accuracy": 0.7737392094502499,
+      "deletion": 0.5803851047171658,
+      "insertion": 0.6695733020160501,
+      "flip": 0.08514386376981797,
+      "retention": 0.7815619495008808,
+      "joint_p": 4.741311688649921e-11,
+      "holm_p": 2.3706558443249606e-10,
+      "certified": true
+    },
+    "qwen35_winoground": {
+      "tasks": 800,
+      "correct": 549,
+      "sources": 391,
+      "accuracy": 0.68625,
+      "deletion": 0.5220534953111681,
+      "insertion": 0.5413576300085252,
+      "flip": 0.09836065573770492,
+      "retention": 0.7140255009107468,
+      "joint_p": 0.5588337650036453,
+      "holm_p": 1.0,
+      "certified": false
+    },
+    "qwen35_cii": {
+      "tasks": 765,
+      "correct": 204,
+      "sources": 193,
+      "accuracy": 0.26666666666666666,
+      "deletion": 0.5323690270581463,
+      "insertion": 0.5169905008635579,
+      "flip": 0.20588235294117646,
+      "retention": 0.4215686274509804,
+      "joint_p": 0.9355234784447007,
+      "holm_p": 1.0,
+      "certified": false
+    },
+    "internvl35_m2cqa": {
+      "tasks": 2201,
+      "correct": 1680,
+      "sources": 1680,
+      "accuracy": 0.7632894139027715,
+      "deletion": 0.5856349206349207,
+      "insertion": 0.646453373015873,
+      "flip": 0.10119047619047619,
+      "retention": 0.7726190476190476,
+      "joint_p": 3.18379042482944e-12,
+      "holm_p": 1.910274254897664e-11,
+      "certified": true
+    },
+    "internvl35_winoground": {
+      "tasks": 800,
+      "correct": 537,
+      "sources": 379,
+      "accuracy": 0.67125,
+      "deletion": 0.5384894459102901,
+      "insertion": 0.5407156992084433,
+      "flip": 0.0931098696461825,
+      "retention": 0.7039106145251397,
+      "joint_p": 0.2007119982686576,
+      "holm_p": 0.8028479930746304,
+      "certified": false
+    },
+    "internvl35_cii": {
+      "tasks": 765,
+      "correct": 209,
+      "sources": 199,
+      "accuracy": 0.27320261437908494,
+      "deletion": 0.5374790619765495,
+      "insertion": 0.5372068676716918,
+      "flip": 0.21052631578947367,
+      "retention": 0.4019138755980861,
+      "joint_p": 0.44503407396035627,
+      "holm_p": 1.0,
+      "certified": false
+    }
+  }
+}

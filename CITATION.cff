@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use COVER, please cite the accepted AAAI 2027 paper below."
+type: software
+title: "COVER: Common-View Occlusion Verification with Exhaustive Ranks"
+authors:
+  - family-names: Xu
+    given-names: Zishan
+  - family-names: Wang
+    given-names: Zilong
+  - family-names: Chen
+    given-names: Wei
+  - family-names: Liu
+    given-names: Jueting
+  - family-names: Xu
+    given-names: Tingting
+  - family-names: Wang
+    given-names: Zehua
+preferred-citation:
+  type: conference-paper
+  title: "Correct for the Wrong Visual Reason? Common-View Intervention Certificates for Cultural Image Understanding"
+  authors:
+    - family-names: Xu
+      given-names: Zishan
+    - family-names: Wang
+      given-names: Zilong
+    - family-names: Chen
+      given-names: Wei
+    - family-names: Liu
+      given-names: Jueting
+    - family-names: Xu
+      given-names: Tingting
+    - family-names: Wang
+      given-names: Zehua
+  collection-title: Proceedings of the AAAI Conference on Artificial Intelligence
+  year: 2027
+  notes: "Accepted at AAAI 2027."
